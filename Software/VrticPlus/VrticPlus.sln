@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VrticPlus", "VrticPlus\VrticPlus.csproj", "{691C028D-2BD0-4ADE-B737-F57B09C29F20}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{691C028D-2BD0-4ADE-B737-F57B09C29F20}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{691C028D-2BD0-4ADE-B737-F57B09C29F20}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{691C028D-2BD0-4ADE-B737-F57B09C29F20}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{691C028D-2BD0-4ADE-B737-F57B09C29F20}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {73C023BA-0C3F-4DEE-985A-C9CD821170A5}
+	EndGlobalSection
+EndGlobal
